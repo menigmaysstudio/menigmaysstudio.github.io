@@ -35,7 +35,7 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var
 <header>
   <div>
     <h1 id="ttl">Winged Syndicate · Gizlilik Politikası</h1>
-    <p class="sub" id="subt">Menigmays Studio · Son güncelleme: 28 Aralık 2026</p>
+    <p class="sub" id="subt">Menigmays Studio · Son güncelleme: 31 Aralık 2026</p>
   </div>
   <nav class="lang" aria-label="Dil / Language">
     <a href="#tr" id="ltr" aria-current="true">Türkçe</a><a href="#en" id="len" aria-current="false">English</a>
@@ -57,6 +57,8 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var
 <tr><td>Oynama kaydı: giriş ve çıkış anı, oynama süresi, hangi ekranlarda ne kadar kaldığın, oyunda yaptığın işler, ilk gün adımların, reklam ve satın alma ekranında nerede vazgeçtiğin</td><td>Oyunun nerede zorladığını ve oyuncuların neden bıraktığını görüp oyunu düzeltmek</td><td>Microsoft PlayFab</td></tr>
 <tr><td>Telefon ve performans: model, Android sürümü, bellek, ekran, grafik birimi, dil, bağlantı türü, saniyedeki kare, takılma, ısınma, oyundaki pil kullanımı, bildirim izni açık mı, oyun ayarların</td><td>Görüntü kalitesini telefona göre ayarlamak, takılmaları gidermek</td><td>Microsoft PlayFab</td></tr>
 <tr><td>Çökme bilgisi: Android'in oyun için tuttuğu kapanış nedeni (çökme, yanıt vermeme, bellek)</td><td>Çökmeleri düzeltmek</td><td>Microsoft PlayFab</td></tr>
+<tr><td>Açılış kaydı: oyun açılırken geldiği adım, yarıda kaldıysa kaç saniyede ve neden kaldığı (çökme, donma, bellek, bağlantı, hata metni), oyun sürümü, telefon modeli, işlemci, grafik birimi, Android sürümü, bellek, boş yer, dil, bağlantı türü</td><td>Oyuna giremeyen telefonları bulup düzeltmek. Oyuncu kimliğin yazılmaz; kuruluma rastgele bir numara verilir, hesabına bağlanmaz.</td><td>Microsoft PlayFab</td></tr>
+<tr><td>Çökme raporu: çökme, donma ve hata kayıtları, oyunun o andaki kısa günlüğü, oturum süresi, telefon modeli, işlemci, grafik birimi, bellek, Android sürümü, dil, ülke ve bölge, rastgele bir kurulum numarası</td><td>Çökmelerin nedenini bulup düzeltmek</td><td>Unity Technologies (Unity Diagnostics)</td></tr>
 <tr><td>Kurulum bilgisi: hangi mağazadan ve ne zaman kurulduğu, Google Play'in verdiği yönlendirme etiketi</td><td>Oyuncuların bizi nereden bulduğunu anlamak</td><td>Google Play, Microsoft PlayFab</td></tr>
 <tr><td>Hata raporu: hata metni, oyun sürümü, telefon modeli, Android sürümü, bellek</td><td>Hataları düzeltmek. Oyuncu kimliğin yazılmaz; yalnız kaç farklı oyuncuda olduğunu saymak için geri çevrilemeyen kısa bir özet tutulur.</td><td>Microsoft PlayFab</td></tr>
 <tr><td>Giriş hatası: hangi adımda takıldığın, hata kodu, oyuncu kimliğin, kümes adın, telefon modeli, bağlantı türü</td><td>Oyuna giremeyen oyuncunun hesabını düzeltebilmek</td><td>Microsoft PlayFab</td></tr>
@@ -78,6 +80,7 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var
   <li>Sıralamada ilk sıralardaysan en iyi kuşların, kümes adın ve sıranla birlikte oyundaki <b>sergi salonunda</b> herkese görünür. Hesabını silersen ya da sıralamadan çıkarsan sergiden de kalkar.</li>
   <li>Kümes adına ve kuşlarına gerçek adını, telefonunu ya da başka kişisel bilgini yazma. Uygunsuz adları oyundan şikâyet edebilir, oyuncuyu engelleyebilirsin.</li>
 </ul>
+
 <h2>Reklam iznin</h2>
 <p>Oyunda zorla gösterilen reklam yoktur; tek reklam, kendi isteğinle izlediğin ödüllü reklamdır. Reklamlar Unity LevelPlay üzerinden Unity Ads ve Google AdMob tarafından sunulur.</p>
 <ul>
@@ -97,12 +100,13 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var
 </ul>
 
 <h2>Verilerin yurt dışına aktarılması</h2>
-<p>Oyun sunucusu Microsoft PlayFab'dır; verilerin başta Amerika Birleşik Devletleri olmak üzere yurt dışındaki Microsoft sunucularında saklanır. Reklam ortakları da verileri kendi ülkelerindeki sunucularda işler.</p>
+<p>Oyun sunucusu Microsoft PlayFab'dır; verilerin başta Amerika Birleşik Devletleri olmak üzere yurt dışındaki Microsoft sunucularında saklanır. Çökme raporları Unity Technologies'in yurt dışındaki sunucularına gider. Reklam ortakları da verileri kendi ülkelerindeki sunucularda işler.</p>
 
 <h2>Saklama süresi</h2>
 <ul>
   <li><b>Hesap ve oyun kaydı:</b> hesabın durduğu sürece. Günlük yedekler hesabının içindedir ve onunla birlikte silinir.</li>
   <li><b>Oynama, telefon ve çökme kaydı:</b> sunucuda en çok 35 gün. Oyunu geliştirmek için bir kopyası geliştiricinin bilgisayarında daha uzun durur; hesabını silersen oradan da çıkarılır.</li>
+  <li><b>Açılış kaydı:</b> sunucuda en çok 35 gün; kimliğin içermeyen bir kopyası geliştiricinin bilgisayarında daha uzun durabilir. <b>Unity'deki çökme raporları:</b> en çok 90 gün (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity oyuncu gizlilik politikası</a>).</li>
   <li><b>Hata raporları:</b> en fazla 150 farklı hata. <b>Giriş hataları:</b> en fazla 100 hata, her birinde son 8 oyuncu. <b>Şikâyetler:</b> en fazla 200 oyuncu. Yenileri geldikçe eskiler silinir.</li>
 </ul>
 
@@ -127,6 +131,7 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var
 
 <main id="en" lang="en" hidden>
 <p>This policy explains what data <b>Winged Syndicate</b> (formerly Pigeon Loft: Open World Sim, Turkish title Güvercin Kümesi, package <code>com.menigmaysstudio.pigeonloftopenworldsim</code>) processes, why, and how you can delete it. The game is online: your progress is stored on the server. The data controller is Menigmays Studio, an independent developer in Türkiye. Contact: <code>menigmays.studio@gmail.com</code></p>
+
 <h2>Data we collect</h2>
 <div class="tbl"><table>
 <thead><tr><th>Data</th><th>Why</th><th>Processed by</th></tr></thead>
@@ -139,6 +144,8 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var
 <tr><td>Play log: when you start and stop, play time, how long you stay on each screen, what you do in the game, your first-day steps, where you leave an ad or purchase screen</td><td>Seeing where the game is hard and why players leave, so we can improve it</td><td>Microsoft PlayFab</td></tr>
 <tr><td>Phone and performance: model, Android version, memory, screen, graphics chip, language, connection type, frame rate, stutter, heat, battery used by the game, whether notifications are allowed, your game settings</td><td>Matching graphics quality to the phone, fixing stutter</td><td>Microsoft PlayFab</td></tr>
 <tr><td>Crash information: the exit reason Android keeps for the game (crash, not responding, low memory)</td><td>Fixing crashes</td><td>Microsoft PlayFab</td></tr>
+<tr><td>Startup log: the step the game reached while opening and, if it did not finish, after how many seconds and why (crash, freeze, memory, connection, error text), game version, phone model, processor, graphics chip, Android version, memory, free storage, language, connection type</td><td>Finding and fixing phones that can't get into the game. Your player ID is not stored; the installation gets a random number that is not linked to your account.</td><td>Microsoft PlayFab</td></tr>
+<tr><td>Crash report: crash, freeze and error records, a short game log from that moment, session length, phone model, processor, graphics chip, memory, Android version, language, country and region, a random installation number</td><td>Finding and fixing the cause of crashes</td><td>Unity Technologies (Unity Diagnostics)</td></tr>
 <tr><td>Install information: which store installed the game and when, the referral tag provided by Google Play</td><td>Understanding how players find us</td><td>Google Play, Microsoft PlayFab</td></tr>
 <tr><td>Error report: error text, game version, phone model, Android version, memory</td><td>Fixing bugs. Your player ID is not stored; only a short one-way digest is kept to count how many players are affected.</td><td>Microsoft PlayFab</td></tr>
 <tr><td>Sign-in error: the step that failed, error code, your player ID, loft name, phone model, connection type</td><td>Repairing the account of a player who can't get in</td><td>Microsoft PlayFab</td></tr>
@@ -180,12 +187,13 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var
 </ul>
 
 <h2>International transfers</h2>
-<p>The game server is Microsoft PlayFab; your data is stored on Microsoft servers abroad, mainly in the United States. Ad partners also process data on servers in their own countries.</p>
+<p>The game server is Microsoft PlayFab; your data is stored on Microsoft servers abroad, mainly in the United States. Crash reports go to Unity Technologies servers abroad. Ad partners also process data on servers in their own countries.</p>
 
 <h2>Retention</h2>
 <ul>
   <li><b>Account and game save:</b> while your account exists. Daily backups live inside your account and are deleted with it.</li>
   <li><b>Play, phone and crash logs:</b> up to 35 days on the server. A copy is kept longer on the developer's computer to improve the game; it is removed from there too if you delete your account.</li>
+  <li><b>Startup log:</b> up to 35 days on the server; a copy without your player ID may be kept longer on the developer's computer. <b>Crash reports at Unity:</b> up to 90 days (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity player privacy policy</a>).</li>
   <li><b>Error reports:</b> at most 150 distinct errors. <b>Sign-in errors:</b> at most 100 errors with the last 8 players each. <b>Reports:</b> at most 200 players. Older entries are removed as new ones arrive.</li>
 </ul>
 
@@ -213,8 +221,8 @@ footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var
 
 <script>
 (function(){
-  var T={tr:["Winged Syndicate · Gizlilik Politikası","Menigmays Studio · Son güncelleme: 28 Aralık 2026"],
-         en:["Winged Syndicate · Privacy Policy","Menigmays Studio · Last updated: 28 December 2026"]};
+  var T={tr:["Winged Syndicate · Gizlilik Politikası","Menigmays Studio · Son güncelleme: 31 Aralık 2026"],
+         en:["Winged Syndicate · Privacy Policy","Menigmays Studio · Last updated: 31 December 2026"]};
   function show(){
     var h=(location.hash||"").replace("#","");
     var l=(h==="en"||h==="delete")?"en":(h==="tr"||h==="silme")?"tr":((navigator.language||"tr").toLowerCase().indexOf("tr")===0?"tr":"en");
